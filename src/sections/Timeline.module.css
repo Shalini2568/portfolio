@@ -1,0 +1,18 @@
+.chart { margin: 3rem 0 4rem; }
+.years { display: grid; grid-template-columns: repeat(8, 1fr); border-bottom: 1px solid var(--ink); font-family: var(--mono); font-size: 0.75rem; }
+.years span { border-left: 1px solid var(--line); padding: 0.3rem 0.3rem; }
+.lane { position: relative; height: 34px; border-bottom: 1px dashed var(--line); }
+.bar { position: absolute; top: 8px; height: 18px; transform-origin: 0 50%; }
+.edu { background: var(--ink); }
+.work { background: var(--vermilion); }
+.lane span { position: absolute; top: 6px; padding: 0 0.5rem; font-family: var(--mono); font-size: 0.72rem; white-space: nowrap; }
+.cols { display: grid; grid-template-columns: 7fr 4fr; gap: clamp(2rem, 7vw, 7rem); }
+.cols h3 { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 2rem; border-bottom: 2px solid var(--ink); margin-bottom: 1.5rem; }
+.entry { position: relative; padding: 0 0 2.5rem 1.6rem; border-left: 1.5px solid var(--ink); }
+.entry::before { content: ''; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--vermilion); }
+.period { font-family: var(--mono); font-size: 0.75rem; color: var(--cobalt); }
+.entry h4 { margin: 0.2rem 0; font-size: clamp(1.4rem, 2.4vw, 2.1rem); line-height: 1.05; font-stretch: 80%; }
+.org { color: var(--muted); }
+.note { display: inline-block; margin-top: 0.4rem; padding: 0.1rem 0.5rem; background: var(--ink); color: var(--paper); font-family: var(--mono); font-size: 0.75rem; }
+.entry ul { margin: 0.9rem 0 0; padding-left: 1.1rem; display: grid; gap: 0.35rem; }
+@media (max-width: 860px) { .cols { grid-template-columns: 1fr; } }

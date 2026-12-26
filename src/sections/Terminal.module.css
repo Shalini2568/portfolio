@@ -1,0 +1,15 @@
+.wrap { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 3rem; align-items: start; }
+.terminal { background: var(--ink); color: var(--paper); font-family: var(--mono); font-size: 0.82rem; box-shadow: 12px 12px 0 var(--cobalt); min-width: 0; }
+.screen { position: relative; height: 420px; overflow-y: auto; padding: 1.25rem; overflow-wrap: anywhere; }
+.screen p { white-space: pre-wrap; margin-bottom: 0.25rem; }
+.screen a { color: #b9c0ff; }
+.entry { margin-bottom: 1rem; }
+.cmd { color: var(--vermilion); }
+.input { display: flex; align-items: center; gap: 0.6rem; padding: 0 1.25rem; border-top: 1px solid rgba(255,255,255,0.2); }
+.input:focus-within { box-shadow: inset 0 0 0 2px var(--vermilion); }
+.input input { flex: 1; min-width: 0; background: none; border: 0; color: inherit; min-height: 52px; font-size: 1rem; outline: none; }
+.input button { background: none; border: 0; color: inherit; width: 44px; height: 44px; display: grid; place-items: center; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.35rem; padding: 0.8rem 1.25rem 1.25rem; }
+.chips button { background: none; border: 1px solid rgba(255,255,255,0.35); color: inherit; min-height: 36px; padding: 0 0.7rem; font-size: 0.75rem; }
+.chips button:hover { background: var(--paper); color: var(--ink); }
+@media (max-width: 900px) { .wrap { grid-template-columns: 1fr; } }

@@ -1,0 +1,15 @@
+.about { background: var(--paper-2); }
+.intro { margin: 2.5rem 0 4rem 42%; font-family: var(--serif); font-size: clamp(1.4rem, 2.2vw, 2rem); line-height: 1.2; max-width: 30ch; }
+.chapters { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--ink); }
+.chapters li { border-top: 1px solid var(--ink); }
+.chapter { position: relative; display: grid; grid-template-columns: 2fr 3fr 4fr 1fr; gap: 1.5rem; align-items: start; padding: 2.2rem 0; }
+.when { font-family: var(--mono); font-size: 0.8rem; color: var(--cobalt); }
+.chapter h3 { font-size: clamp(1.5rem, 2.6vw, 2.4rem); line-height: 1; font-stretch: 80%; }
+.chapter p { color: var(--muted); }
+.num { font-family: var(--serif); font-style: italic; font-size: 5rem; line-height: 0.8; text-align: right; color: var(--vermilion); }
+@media (max-width: 860px) {
+  .intro { margin-left: 0; }
+  .chapter { grid-template-columns: 1fr auto; gap: 0.6rem; }
+  .when, .chapter h3, .chapter p { grid-column: 1; }
+  .num { position: absolute; right: 0; top: 1.6rem; font-size: 3.5rem; opacity: 0.6; }
+}
